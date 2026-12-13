@@ -62,7 +62,7 @@ All notable changes to this project will be documented in this file.
 - Retries on `POST`/`PATCH` are now opt-in: add `retryMethods: ["POST"]` (or a `shouldRetry`) if you relied on them.
 - Failed responses type `data` as `unknown`; narrow it (e.g. `(res.data as ApiError)`) before reading the server's error body.
 
-- Remove `getRss` imports: RSS/Atom support no longer exists in Venus; use the standalone [`venus-rss`](https://www.npmjs.com/package/venus-rss) package (`getRss`, `parse`, `build`, `discover`, and a `venusFetcher` adapter for Venus clients).
+- Remove `getRss` imports: RSS/Atom support no longer exists in Venus; use the standalone [`@braydev/venus-rss`](https://www.npmjs.com/package/@braydev/venus-rss) package (`getRss`, `parse`, `build`, `discover`, and a `venusFetcher` adapter for Venus clients).
 - Replace the legacy config API: `venusConfig.setBaseURL(url)` → `venus.config({ baseURL: url })`, `setGlobalHeaders(h)` → `venus.config({ headers: h })`, `getGlobalHeaders()` → `venus.config().headers`, `reset()` → `venus.reset()`.
 - Replace progress options: `onUploadProgress`/`onDownloadProgress`/`useXHR` → `progress: ({ direction, loaded, percent }) => {}` and handle both directions in the same callback.
 - `PARSING_ERROR` → `JSON_PARSE_ERROR` if you match on error codes.
