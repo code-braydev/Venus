@@ -436,6 +436,9 @@ Arrays, nested objects, `Date` and `null`/`undefined` handling are built in.
 1. **RSS/Atom support removed**: `getRss` and `fast-xml-parser` are gone.
    Venus v3 is a specialized HTTP/HTTPS client with zero dependencies — no
    feed code and no parsers ship with the package.
+   Feed support now lives in the standalone
+   [`venus-rss`](https://www.npmjs.com/package/venus-rss) package, which plugs
+   into Venus with `venusFetcher(venus)`.
 2. **`venusConfig` was removed**: replace the granular setters with the
    declarative call (it also covers `timeout` and `retry`):
 
