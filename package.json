@@ -18,6 +18,34 @@
     "LICENSE"
   ],
   "license": "MIT",
+  "author": "BrayDev (https://github.com/code-braydev)",
+  "homepage": "https://venus.braydev.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/code-braydev/Venus.git"
+  },
+  "bugs": {
+    "url": "https://github.com/code-braydev/Venus/issues"
+  },
+  "keywords": [
+    "http",
+    "http-client",
+    "fetch",
+    "xhr",
+    "xmlhttprequest",
+    "request",
+    "retry",
+    "timeout",
+    "upload-progress",
+    "typescript",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "build": "tsup src/index.ts --format cjs,esm --dts --clean --minify",
     "dev": "tsup src/index.ts --watch --format cjs,esm",

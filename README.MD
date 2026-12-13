@@ -1,5 +1,13 @@
 # 🪐 Venus
 
+[![CI](https://github.com/code-braydev/Venus/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/code-braydev/Venus/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/@braydev/venus)](https://www.npmjs.com/package/@braydev/venus)
+[![minzipped size](https://img.shields.io/bundlephobia/minzip/@braydev/venus)](https://bundlephobia.com/package/@braydev/venus)
+[![types](https://img.shields.io/npm/types/@braydev/venus)](https://www.npmjs.com/package/@braydev/venus)
+[![license](https://img.shields.io/npm/l/@braydev/venus)](https://github.com/code-braydev/Venus/blob/master/LICENSE)
+
+**[Documentation](https://venus.braydev.xyz)** · [Changelog](https://github.com/code-braydev/Venus/blob/master/CHANGELOG.md)
+
 > **EN:** HTTP, without friction. A modern, zero-dependency HTTP client that turns complex fetch patterns into a calm and predictable experience.
 >
 > **ES:** HTTP, sin fricción. Un cliente HTTP moderno y de cero dependencias que convierte los patrones complejos de fetch en una experiencia tranquila y predecible.
@@ -436,6 +444,9 @@ Arrays, nested objects, `Date` and `null`/`undefined` handling are built in.
 1. **RSS/Atom support removed**: `getRss` and `fast-xml-parser` are gone.
    Venus v3 is a specialized HTTP/HTTPS client with zero dependencies — no
    feed code and no parsers ship with the package.
+   Feed support now lives in the standalone
+   [`@braydev/venus-rss`](https://www.npmjs.com/package/@braydev/venus-rss) package, which plugs
+   into Venus with `venusFetcher(venus)`.
 2. **`venusConfig` was removed**: replace the granular setters with the
    declarative call (it also covers `timeout` and `retry`):
 
@@ -487,8 +498,14 @@ Arrays, nested objects, `Date` and `null`/`undefined` handling are built in.
 Venus is fully tested with **Vitest**.
 
 ```bash
-npm test
+npm test             # runtime tests
+npm run typecheck    # tsc on src
+npm run test:types   # tests + type narrowing
 ```
+
+## 🤝 Contributing
+
+See [CONTRIBUTING.md](https://github.com/code-braydev/Venus/blob/master/CONTRIBUTING.md). To report a vulnerability, follow the [security policy](https://github.com/code-braydev/Venus/blob/master/SECURITY.md).
 
 ## 📄 License
 
