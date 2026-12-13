@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.2] - 2026-12-13
+
+No runtime changes.
+
+- **Changed:** package metadata (repository, homepage, issues, keywords, `engines: node >=18`) and README badges.
+- **Changed:** releases are now published from GitHub Actions with npm Trusted Publishing and provenance.
+
 ## [3.0.1] - 2026-11-18
 
 > **Note:** `3.0.0` was retracted from npm shortly after its release. `3.0.1` is the first supported release of the v3 line, and the entry below is the complete summary of v3.
