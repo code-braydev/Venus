@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://venus.braydev.xyz
+    about: Guides and API reference
+  - name: Security vulnerability
+    url: https://github.com/code-braydev/Venus/security/advisories/new
+    about: Report it privately
