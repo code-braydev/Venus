@@ -1,6 +1,6 @@
 # Contributing to Venus
 
-Thanks for helping out. Bug reports and pull requests are welcome.
+Thanks for helping out. Bug reports and pull requests are welcome. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Setup
 

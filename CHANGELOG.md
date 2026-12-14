@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.0.3] - 2026-12-13
+
+No runtime changes.
+
+- **Fixed:** CommonJS consumers now get the CJS type declarations (`index.d.cts`) instead of the ESM ones.
+- **Changed:** GitHub Actions are pinned to commit SHAs.
+- Added a code of conduct.
+
 ## [3.0.2] - 2026-12-13
 
 No runtime changes.
