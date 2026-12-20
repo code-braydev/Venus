@@ -1,3 +1,5 @@
+<!-- PR title must follow Conventional Commits: feat: ..., fix: ..., chore: ..., docs: ... It becomes the squash commit on main. -->
+
 ## What and why
 
 ## Checklist
